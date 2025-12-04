@@ -1,0 +1,42 @@
+*, html, body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: url('imej/pedang.png'), auto;
+}
+body{
+    transition: all .7s ease-in-out;
+}
+.containerback {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.circle {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+.boxbackk{
+    width: 20%;
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: space-evenly;
+    cursor: url('imej/pedangemas.png'), auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+.red{
+    background-color: #B70404;
+}
+.blue{
+    background-color: #4942E4;
+}
+.green{
+    background-color: #609966;
+}
+.black{
+    background-color: #333333;
+}

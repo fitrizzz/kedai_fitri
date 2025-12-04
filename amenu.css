@@ -1,0 +1,124 @@
+body {
+    /* background: url(imej/backori1.jpg); */
+    /* background-image: linear-gradient(to bottom right, #57C5B6, #159895, #1A5F7A, #002B5B); */
+    /* background-image: linear-gradient(#14279B, #3D56B2); */
+    background-color: blue;
+
+    cursor: url('imej/pedangemas.png'), auto;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: verdana;
+}
+:root {
+    --main-color:#ff702a;
+    --text-color:#fff;
+    --bg-color:#1e1c2a;
+    --big-font:60px;
+    --h2-font:2.25rem;
+    --p-font:0.9rem;
+
+}
+h1{
+    font-family: verdana;
+}
+h2 {
+    font-family: verdana;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    
+    margin: 0px auto;
+    padding: 26px 0px 26px 45px;;
+    margin-left: 125px;
+}
+
+body {
+    margin: 0px;
+}
+
+
+
+div.home {
+	width: 550px;
+padding: 100px;
+margin: 0px
+auto;
+
+}
+
+div.menubar { 
+    margin-top: 0px;
+
+    width: 100%;
+    /* panjang melintang */
+
+    height: 50px;
+    /* panjang ke bawah */
+    
+    object-position: 500px;
+    padding: 0px;
+    /* background-color: var(--bg-color); */
+}
+
+ul {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+    text-align: right;
+}
+.ya{
+    position: relative;
+}
+ul li {
+    display: block;
+    float: left;
+}
+
+li ul {
+    display: none;
+}
+
+ul li a {
+	
+/*	butang kt header*/
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    text-align: center;
+    color: var(--text-color);
+	transition: .5s;
+    width: 160px;
+    padding: 14px;
+    margin-right: 0px;
+    display: block;
+    text-decoration: none;
+    
+    
+}
+
+ul li a:hover {
+    color: var(--main-color); 
+}
+
+li:hover ul {
+    display: block;
+    position: absolute;
+}
+
+li:hover li {
+    float: none;
+}
+
+li:hover a {
+    /* warna butang yg ade choise */
+	color: var(--text-color);
+    /* background-color: var(--bg-color); */
+   
+}
+
+.ner{
+    height: 100% ;
+    width: 100%;
+}
+

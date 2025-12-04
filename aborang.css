@@ -1,0 +1,98 @@
+body {
+    /* background: url(imej/backori1.jpg); */
+    /* background-image: linear-gradient(to bottom right, #0B2447, #19376D, #576CBC); */
+    /* background-image: linear-gradient(to bottom right, #57C5B6, #159895, #1A5F7A, #002B5B); */
+    /* background-image: linear-gradient(#14279B, #3D56B2); */
+    /* background-image: linear-gradient(#14279B, #3D56B2, #5C7AEA); */
+    /* background-image: linear-gradient(#0B2447, #19376D, #576CBC); */
+    background-color: blue;
+    cursor: url('imej/pedang.png'), auto;
+
+
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+img.tajuk {
+    margin-top: 80px;
+}
+
+h3 {
+    font-family: verdana;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: #fff4;
+    
+	
+    /* borang log in */
+    padding: 10px 22px;
+    border-radius: 5px 5px 0px 0px;
+    margin: 60px auto 0px;
+    /* background-color: var(--main-color); */
+    /* box-shadow: 0px 0px 2px 2px var(--main-color); */
+}
+
+form {
+    text-align: center;
+    padding: 22px;
+    /* border: 2px solid var(--main-color); */
+    border-radius: 0px 0px 5px 5px;
+    margin: 0px auto;
+    background-color: #fff4;
+    /* box-shadow: 0px 0px 2px 2px var(--main-color); */
+
+}
+
+form.pendek, h3.pendek {
+    width: 250px; 
+}
+
+form.panjang, h3.panjang {
+    width:330px;
+}
+
+input[type="text"], 
+input[type="password"] {
+    background-color: #fff4;
+    width: 200px;
+    padding: 6px 5px; 
+    margin: 5px;
+    border-radius: 10px;
+    cursor: url('imej/pedangemas.png'), auto;
+}
+::placeholder {
+    transition: .3s;
+    color: black;
+    cursor: url('imej/pedangemas.png'), auto;
+}
+
+select {
+    width: 150px;
+    padding: 6px 10px; 
+    margin: 5px;
+    background-color: #fff4;
+    cursor: url('imej/pedangemas.png'), auto;
+
+}
+
+input[type="file"] {
+
+    width: 200px;
+    padding: 2px;
+    margin: 5px;
+    cursor: url('imej/pedangemas.png'), auto;
+
+}
+
+td:nth-child(1) {
+    font-family: verdana;
+    font-size: 14px;
+    text-align: left;
+    
+    width: 200px;
+}
+
+
